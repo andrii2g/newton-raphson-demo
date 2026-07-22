@@ -18,4 +18,4 @@ The solver checks both `abs(f(x)) <= FunctionTolerance` and `abs(step) <= StepTo
 
 A zero or small derivative makes an update unreliable, so the derivative threshold is checked before division. Function values, derivatives, corrections, next estimates, and steps are checked for finiteness in their normative order.
 
-The method can cycle or diverge, so an iteration limit is mandatory. Numerical failures are typed results; invalid inputs and delegate exceptions remain exceptions. See [ALGORITHM_SPEC.md](ALGORITHM_SPEC.md) for the exact state machine.
+The method can cycle or diverge, so an iteration limit is mandatory. Numerical failures are typed results; invalid inputs and delegate exceptions remain exceptions. The Core tests cover the solver's evaluation order and terminal states.
