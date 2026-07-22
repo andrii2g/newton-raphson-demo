@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>NewtonRaphson.Cli.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="xunit.runner.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3.mtp-v2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/NewtonRaphson.Cli/NewtonRaphson.Cli.csproj" />
+    <ProjectReference Include="../../src/NewtonRaphson.Core/NewtonRaphson.Core.csproj" />
+  </ItemGroup>
+</Project>
