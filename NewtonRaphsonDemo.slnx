@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NewtonRaphson.Cli/NewtonRaphson.Cli.csproj" />
+    <Project Path="src/NewtonRaphson.Core/NewtonRaphson.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NewtonRaphson.Cli.Tests/NewtonRaphson.Cli.Tests.csproj" />
+    <Project Path="tests/NewtonRaphson.Core.Tests/NewtonRaphson.Core.Tests.csproj" />
+  </Folder>
+</Solution>
