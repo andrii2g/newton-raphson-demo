@@ -10,25 +10,29 @@ internal static class SolveCommand
     internal static Command Create(TextWriter output, TextWriter error)
     {
         var exampleOption = new Option<string>("--example") { Description = "Name of a predefined example.", Required = true };
-        var initialOption = new Option<double>("--initial") { Description = "Finite initial estimate.", Required = true };
+        var initialOption = new Option<double>("--initial") { Description = "Finite initial estimate.", Required = true, CustomParser = InvariantParsers.ParseDouble };
         var functionToleranceOption = new Option<double>("--function-tolerance")
         {
             Description = "Positive residual tolerance.",
+            CustomParser = InvariantParsers.ParseDouble,
             DefaultValueFactory = _ => 1e-12
         };
         var stepToleranceOption = new Option<double>("--step-tolerance")
         {
             Description = "Positive scaled-step tolerance.",
+            CustomParser = InvariantParsers.ParseDouble,
             DefaultValueFactory = _ => 1e-12
         };
         var derivativeToleranceOption = new Option<double>("--derivative-tolerance")
         {
             Description = "Non-negative derivative threshold.",
+            CustomParser = InvariantParsers.ParseDouble,
             DefaultValueFactory = _ => 1e-14
         };
         var maximumIterationsOption = new Option<int>("--max-iterations")
         {
             Description = "Positive maximum number of Newton updates.",
+            CustomParser = InvariantParsers.ParseInt32,
             DefaultValueFactory = _ => 100
         };
         var formatOption = new Option<string>("--format")
